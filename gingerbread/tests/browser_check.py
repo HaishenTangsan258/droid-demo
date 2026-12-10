@@ -39,13 +39,17 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 class Browser:
     def __init__(self):
-        session = os.environ.get("AGENT_BROWSER_SESSION") or f"gingerbread-qa-{uuid4().hex[:12]}"
+        session = f"gingerbread-qa-{uuid4().hex[:12]}"
         self.command = ["agent-browser", "--session", session, "--json"]
+        self.environment = os.environ.copy()
+        # Viewport emulation requires standalone Chromium, not Factory's in-app browser pane.
+        for variable in ("AGENT_BROWSER_CDP", "AGENT_BROWSER_SESSION", "FACTORY_DESKTOP_CDP_PORT"):
+            self.environment.pop(variable, None)
 
     def run(self, *args, source=None):
         process = subprocess.run(
             [*self.command, *map(str, args)], input=source, capture_output=True,
-            text=True, timeout=30,
+            text=True, timeout=30, env=self.environment,
         )
         try:
             result = json.loads(process.stdout)
