@@ -1,0 +1,38 @@
+# Factory Automation: Naughty-or-Nice Repository Sweep
+
+A scheduled Droid scans this repository for unfinished-work markers and returns a festive Markdown report. Urgent markers are sorted to the top, owners are recognized with `TODO(name):` syntax, and clean files make the nice list.
+
+## Trigger and behavior
+
+- **Trigger:** remote Factory schedule, `0 9 * * *` (daily at 09:00, using the automation runner's configured timezone).
+- **Runner:** fresh Factory Environment named `droid-environment`.
+- **Action:** clone the public repository, run `python3 scripts/naughty_or_nice.py --repo .`, read the generated report, and return it as the run result.
+- **Side effects:** the automation does not commit or push changes. Its report is generated in the run workspace.
+- **Model:** Factory's lowest-cost available model, because this is a mechanical scheduled job.
+
+## Run it locally
+
+```bash
+python3 scripts/naughty_or_nice.py --repo .
+open reports/naughty-or-nice.md
+```
+
+The scanner recognizes `TODO`, `FIXME`, `HACK`, and `XXX` in common source formats. Add `naughty-or-nice:ignore` to a source line to exclude it. Markdown, binary files, files over 1 MB, dependencies, and build outputs are skipped.
+
+## Recreate the Factory Automation
+
+Create a remote scheduled automation in Factory with the settings above and this prompt:
+
+```text
+Build and run the Guildmas Naughty-or-Nice repository sweep.
+
+Start with a fresh workspace at /tmp/guildmas-naughty-or-nice. Remove only that generated directory if it exists, then clone https://github.com/HaishenTangsan258/droid-demo.git into it with git clone --depth 1. Change into the cloned repository and run:
+
+python3 scripts/naughty_or_nice.py --repo . --output reports/naughty-or-nice.md
+
+Read reports/naughty-or-nice.md and return the complete report in your final message. State the number of open markers and source files scanned. Do not edit, commit, or push the repository. This run is the proof of execution for Guildmas Stop D.
+```
+
+## Proof of execution
+
+The checked-in sample is at `reports/naughty-or-nice.md`. The Factory Automation ID and run link are recorded below after the live run.
