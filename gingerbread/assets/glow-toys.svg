@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230">
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff2ae"/><stop offset=".57" stop-color="#ffd18a"/><stop offset="1" stop-color="#eb8951"/>
+    </linearGradient>
+  </defs>
+  <rect x="111" y="157" width="100" height="33" rx="2.2" fill="url(#glass)"/>
+  <path d="M56 171v-4a11 11 0 0 1 22 0v4z" fill="url(#glass)"/>
+  <path d="M112 183h98m-143-27v14m-10-6h20" fill="none" stroke="#a3614b" stroke-width="1.6"/>
+  <path d="M116 181h23v-10h-8v-6h-8v6h-7zM120 181a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm15 0a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z" fill="#825351"/>
+  <path d="M154 178h13v7h-13zm-2 0h17v-5h-17z" fill="#647c6a"/>
+  <path d="M175 178h13v7h-13zm-2 0h17v-5h-17z" fill="#ad6257"/>
+  <path d="M159.5 185v-11q-10-6-6-8 4-3 6 8 2-11 6-8 4 2-6 8m21 11v-11q-10-6-6-8 4-3 6 8 2-11 6-8 4 2-6 8" stroke="#856147" stroke-width="1.4" fill="none"/>
+  <path d="M145 157v33m49-33v33" stroke="#9a6551" stroke-width="2"/>
+  <path d="M115 160h7m27 0h8m41 0h7m-144 0h4" fill="none" stroke="#fff6cb" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

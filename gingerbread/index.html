@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18152c">
+  <meta name="description" content="Follow Candy Cane Lane through an interactive gingerbread village at Factory Guildmas Stop O.">
+  <title>Gingerbread Village · Factory Guildmas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23282140'/%3E%3Cpath d='m6 15 10-9 10 9v11H6z' fill='%23c87a51' stroke='%23fff1df' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M13 26v-8h6v8' fill='%23ffd394'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./village.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-house" viewBox="0 0 24 24">
+      <path d="m3 11 9-8 9 8M5 9.5V21h14V9.5M10 21v-7h4v7M7.5 11h1m7 0h1"/>
+    </symbol>
+    <symbol id="icon-lights" viewBox="0 0 24 24">
+      <path d="M9 18h6m-5 3h4M8.5 15.5l-.3-.8C6.9 13.6 6 12.1 6 10a6 6 0 0 1 12 0c0 2.1-.9 3.6-2.2 4.7l-.3.8zM12 1v1M2 10h1m18 0h1M4.5 3.5l1 1m13 0 1-1"/>
+    </symbol>
+    <symbol id="icon-snow" viewBox="0 0 24 24">
+      <path d="M12 2v20m-3-17 3 3 3-3m-6 14 3-3 3 3M3.3 7l17.4 10M4.4 11.2l4.1-1.1-1.1-4.1m9.2 12  -1.1-4.1 4.1-1.1M3.3 17 20.7 7m-13.3 11 1.1-4.1-4.1-1.1m15.2-1.6-4.1-1.1 1.1-4.1"/>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15m-6-6 6 6-6 6"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path d="M12 2c1.2 6.1 3.9 8.8 10 10-6.1 1.2-8.8 3.9-10 10C10.8 15.9 8.1 13.2 2 12 8.1 10.8 10.8 8.1 12 2Z"/>
+    </symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#icon-house"/></svg></span>
+        <div><span class="brand-name">Factory Guildmas</span><span class="brand-stop">Stop O · Winter Village</span></div>
+      </div>
+      <div class="village-controls" aria-label="Village settings" role="group">
+        <button type="button" class="setting" id="lights-toggle" aria-pressed="true" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#icon-lights"/></svg>
+          <span>Village lights</span>
+          <span class="setting-state" aria-hidden="true">On</span>
+        </button>
+        <button type="button" class="setting" id="snow-toggle" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#icon-snow"/></svg>
+          <span>Pause snowfall</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="world">
+    <div class="sky" aria-hidden="true">
+      <div class="starfield"></div>
+      <div class="moon"></div>
+      <svg class="sparkle sparkle-west icon"><use href="#icon-star"/></svg>
+      <svg class="sparkle sparkle-east icon"><use href="#icon-star"/></svg>
+      <svg class="sparkle sparkle-low icon"><use href="#icon-star"/></svg>
+    </div>
+    <div class="landscape" aria-hidden="true">
+      <svg viewBox="0 0 1440 390" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="snowbank" x2="0" y2="1">
+            <stop stop-color="#f7eaff"/>
+            <stop offset="1" stop-color="#b7a5d6"/>
+          </linearGradient>
+          <linearGradient id="lane" x2="0" y2="1">
+            <stop stop-color="#c39cc0"/>
+            <stop offset="1" stop-color="#9a7fa8"/>
+          </linearGradient>
+          <path id="fir" d="M0-110 17-76 11-76 27-52 18-52 35-26 24-26 43 0-43 0-24-26-35-26-18-52-27-52-11-76-17-76Z"/>
+          <g id="cane">
+            <path d="M0 0v-55a13 13 0 0 1 26 0v6" fill="none" stroke="#80628c" stroke-width="15" stroke-linecap="round"/>
+            <path d="M0 0v-55a13 13 0 0 1 26 0v6" fill="none" stroke="#fff1ef" stroke-width="11" stroke-linecap="round"/>
+            <path d="M0 0v-55a13 13 0 0 1 26 0v6" fill="none" stroke="#d74d78" stroke-width="11" stroke-dasharray="6 8"/>
+          </g>
+        </defs>
+        <path fill="#333357" d="M0 130C220 11 382 101 564 128c184 28 315-91 485-69 160 21 208-23 391 41v290H0Z"/>
+        <path fill="#4f4974" d="M0 186c169-95 260-25 423-18 188 9 249-67 409-49 211 23 361 95 608 4v267H0Z"/>
+        <g fill="#4f4974">
+          <use href="#fir" transform="translate(45 184) scale(.91)"/><use href="#fir" transform="translate(123 176) scale(.52)"/>
+          <use href="#fir" transform="translate(219 171) scale(.67)"/><use href="#fir" transform="translate(1270 173) scale(.64)"/>
+          <use href="#fir" transform="translate(1340 167) scale(.56)"/><use href="#fir" transform="translate(1414 163) scale(.94)"/>
+        </g>
+        <path fill="#7c6a99" d="M0 210c220-61 304 23 499 6 174-15 304-56 461-36 203 26 338 46 480-9v219H0Z"/>
+        <g fill="#645483">
+          <use href="#fir" transform="translate(13 234) scale(.95)"/><use href="#fir" transform="translate(80 227) scale(.58)"/>
+          <use href="#fir" transform="translate(1375 229) scale(.66)"/><use href="#fir" transform="translate(1425 233) scale(1.02)"/>
+        </g>
+        <path fill="url(#snowbank)" d="M0 243c149-36 273-18 418-10 191 11 260-26 441-14 203 14 373 32 581-5v176H0Z"/>
+        <path fill="url(#lane)" opacity=".67" d="M0 304c167-47 386-38 553-26 169 13 257-25 428-18 182 8 280 29 459-1v37c-167 42-302 12-462 16-157 4-289 45-434 26-147-19-388-24-544 45Z"/>
+        <path d="M0 305c167-47 386-38 553-26 169 13 257-25 428-18 182 8 280 29 459-1M0 382c156-69 397-64 544-45 145 19 277-22 434-26 160-4 295 26 462-16" fill="none" stroke="#f9edff" stroke-width="4" opacity=".7"/>
+        <g fill="#f8eafa" opacity=".8">
+          <ellipse cx="54" cy="276" rx="21" ry="4"/><ellipse cx="176" cy="367" rx="28" ry="5"/>
+          <ellipse cx="402" cy="347" rx="12" ry="3"/><ellipse cx="861" cy="351" rx="19" ry="4"/>
+          <ellipse cx="1289" cy="319" rx="23" ry="4"/><ellipse cx="1403" cy="354" rx="16" ry="4"/>
+        </g>
+        <use href="#cane" transform="translate(63 294) rotate(-12) scale(1.02)"/>
+        <use href="#cane" transform="translate(99 286) rotate(13) scale(.76)"/>
+        <use href="#cane" transform="translate(1372 286) rotate(13) scale(1.05)"/>
+        <use href="#cane" transform="translate(1336 282) rotate(-14) scale(.7)"/>
+      </svg>
+    </div>
+    <div class="snowfall is-paused" aria-hidden="true"></div>
+
+    <section class="village" aria-labelledby="village-title">
+      <div class="intro">
+        <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#icon-star"/></svg> A little winter wonderland <svg class="icon" aria-hidden="true"><use href="#icon-star"/></svg></p>
+        <h1 id="village-title">Gingerbread <em>Village</em></h1>
+        <p class="intro-copy">Follow Candy Cane Lane to four little doors, each with a story to tell.</p>
+      </div>
+      <noscript><p class="no-script">You can stroll through the village without JavaScript. Enable it to visit houses or change the lights and snowfall.</p></noscript>
+
+      <ul class="house-row" role="list" aria-label="Houses on Candy Cane Lane">
+        <li class="house-stop house-stop-bakery">
+          <div class="house-art" aria-hidden="true">
+            <img src="./assets/house-bakery.svg" alt="">
+            <img class="house-glow" src="./assets/glow-bakery.svg" alt="">
+          </div>
+          <div class="house-sign">
+            <p class="house-number">01 <span>·</span> Candy Cane Lane</p>
+            <h2>Hearthside Bakery</h2>
+            <p class="house-note">Fresh from the oven</p>
+            <button class="visit-button" type="button" aria-label="Visit Hearthside Bakery" aria-haspopup="dialog" aria-controls="visit-bakery" hidden>
+              Visit <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </button>
+          </div>
+        </li>
+        <li class="house-stop house-stop-post">
+          <div class="house-art" aria-hidden="true">
+            <img src="./assets/house-post.svg" alt="">
+            <img class="house-glow" src="./assets/glow-post.svg" alt="">
+          </div>
+          <div class="house-sign">
+            <p class="house-number">02 <span>·</span> Candy Cane Lane</p>
+            <h2>Peppermint Post</h2>
+            <p class="house-note">Letters from the lane</p>
+            <button class="visit-button" type="button" aria-label="Visit Peppermint Post" aria-haspopup="dialog" aria-controls="visit-post" hidden>
+              Visit <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </button>
+          </div>
+        </li>
+        <li class="house-stop house-stop-toys">
+          <div class="house-art" aria-hidden="true">
+            <img src="./assets/house-toys.svg" alt="">
+            <img class="house-glow" src="./assets/glow-toys.svg" alt="">
+          </div>
+          <div class="house-sign">
+            <p class="house-number">03 <span>·</span> Candy Cane Lane</p>
+            <h2>Gumdrop Toy Shop</h2>
+            <p class="house-note">Handmade little wonders</p>
+            <button class="visit-button" type="button" aria-label="Visit Gumdrop Toy Shop" aria-haspopup="dialog" aria-controls="visit-toys" hidden>
+              Visit <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </button>
+          </div>
+        </li>
+        <li class="house-stop house-stop-observatory">
+          <div class="house-art" aria-hidden="true">
+            <img src="./assets/house-observatory.svg" alt="">
+            <img class="house-glow" src="./assets/glow-observatory.svg" alt="">
+          </div>
+          <div class="house-sign">
+            <p class="house-number">04 <span>·</span> Candy Cane Lane</p>
+            <h2>Starlight Observatory</h2>
+            <p class="house-note">A window to the stars</p>
+            <button class="visit-button" type="button" aria-label="Visit Starlight Observatory" aria-haspopup="dialog" aria-controls="visit-observatory" hidden>
+              Visit <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <svg class="icon" aria-hidden="true"><use href="#icon-star"/></svg>
+    <p>Made with a sprinkle of Guildmas magic</p>
+    <svg class="icon" aria-hidden="true"><use href="#icon-star"/></svg>
+  </footer>
+
+  <dialog class="visit-dialog house-stop-bakery" id="visit-bakery" aria-labelledby="bakery-title">
+    <form method="dialog" class="visit-close">
+      <button type="submit" class="close-button" aria-label="Close visit" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </form>
+    <div class="visit-art" aria-hidden="true">
+      <img src="./assets/house-bakery.svg" alt="">
+      <img class="visit-glow" src="./assets/glow-bakery.svg" alt="">
+    </div>
+    <div class="visit-story">
+      <p class="house-number">01 <span>·</span> Candy Cane Lane</p>
+      <h2 id="bakery-title">Hearthside Bakery</h2>
+      <p>Warm spice drifts out past the frosted windows. Inside, a baker slides a tray of ginger stars onto the counter and sets another mug of cocoa by the hearth.</p>
+      <p class="visit-detail"><svg class="icon" aria-hidden="true"><use href="#icon-star"/></svg><span><strong>Tonight’s special</strong> Candied orange cocoa and a ginger star.</span></p>
+    </div>
+  </dialog>
+
+  <dialog class="visit-dialog house-stop-post" id="visit-post" aria-labelledby="post-title">
+    <form method="dialog" class="visit-close">
+      <button type="submit" class="close-button" aria-label="Close visit" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </form>
+    <div class="visit-art" aria-hidden="true">
+      <img src="./assets/house-post.svg" alt="">
+      <img class="visit-glow" src="./assets/glow-post.svg" alt="">
+    </div>
+    <div class="visit-story">
+      <p class="house-number">02 <span>·</span> Candy Cane Lane</p>
+      <h2 id="post-title">Peppermint Post</h2>
+      <p>A brass bell jingles as you step in. On the sorting table, red ribbon bundles the night’s letters, and a last postcard waits beside the peppermint ink.</p>
+      <p class="visit-detail"><svg class="icon" aria-hidden="true"><use href="#icon-star"/></svg><span><strong>On the counter</strong> A snowflake stamp for every winter wish.</span></p>
+    </div>
+  </dialog>
+
+  <dialog class="visit-dialog house-stop-toys" id="visit-toys" aria-labelledby="toys-title">
+    <form method="dialog" class="visit-close">
+      <button type="submit" class="close-button" aria-label="Close visit" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </form>
+    <div class="visit-art" aria-hidden="true">
+      <img src="./assets/house-toys.svg" alt="">
+      <img class="visit-glow" src="./assets/glow-toys.svg" alt="">
+    </div>
+    <div class="visit-story">
+      <p class="house-number">03 <span>·</span> Candy Cane Lane</p>
+      <h2 id="toys-title">Gumdrop Toy Shop</h2>
+      <p>A clockwork train rolls under shelves of painted ponies and tiny tin drums. At the workbench, a toymaker puts the finishing stripe on a sugarplum sled.</p>
+      <p class="visit-detail"><svg class="icon" aria-hidden="true"><use href="#icon-star"/></svg><span><strong>In the window</strong> A toy train that loops around a gumdrop mountain.</span></p>
+    </div>
+  </dialog>
+
+  <dialog class="visit-dialog house-stop-observatory" id="visit-observatory" aria-labelledby="observatory-title">
+    <form method="dialog" class="visit-close">
+      <button type="submit" class="close-button" aria-label="Close visit" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </form>
+    <div class="visit-art" aria-hidden="true">
+      <img src="./assets/house-observatory.svg" alt="">
+      <img class="visit-glow" src="./assets/glow-observatory.svg" alt="">
+    </div>
+    <div class="visit-story">
+      <p class="house-number">04 <span>·</span> Candy Cane Lane</p>
+      <h2 id="observatory-title">Starlight Observatory</h2>
+      <p>Follow the spiral stair to a telescope trimmed with icing. The astronomer points it past the chimney smoke to a constellation that looks just like a mitten.</p>
+      <p class="visit-detail"><svg class="icon" aria-hidden="true"><use href="#icon-star"/></svg><span><strong>In the eyepiece</strong> The Little Mitten, just above the rooftops.</span></p>
+    </div>
+  </dialog>
+</body>
+</html>

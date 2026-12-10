@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230">
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff4b0"/><stop offset=".57" stop-color="#ffd795"/><stop offset="1" stop-color="#eb8c50"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#glass)" d="M113 174v-9a13 13 0 0 1 26 0v9zm-52-22h23v27H61zm107 0h23v27h-23z"/>
+  <path d="M126 153v20m-12-10h24m-65.5-11v27m-11-13h22m96-14v27m-11-13h22" fill="none" stroke="#965e48" stroke-width="1.7"/>
+  <path d="M64 155h5m49 3h4m49-3h5" fill="none" stroke="#fff9d0" stroke-width="1.3" stroke-linecap="round"/>
+</svg>
