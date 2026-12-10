@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230">
+  <defs>
+    <linearGradient id="cookie" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#efba82"/><stop offset=".6" stop-color="#c48055"/><stop offset="1" stop-color="#9b5a44"/>
+    </linearGradient>
+    <linearGradient id="dome" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#98bba0"/><stop offset=".47" stop-color="#618d7d"/><stop offset="1" stop-color="#335e5a"/>
+    </linearGradient>
+    <linearGradient id="brass" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f8dda0"/><stop offset=".48" stop-color="#e6b274"/><stop offset="1" stop-color="#a36353"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fffbed"/><stop offset=".63" stop-color="#eff5ed"/><stop offset="1" stop-color="#a9c0c1"/>
+    </linearGradient>
+    <pattern id="crumb" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#8a4a41" opacity=".49"/><circle cx="13" cy="10" r="1" fill="#ffcd9a" opacity=".64"/>
+    </pattern>
+  </defs>
+  <ellipse cx="130" cy="219" rx="117" ry="8" fill="#071c22" opacity=".3"/>
+  <path fill="url(#snow)" d="M12 213q10-8 34-8 24-6 49-4 27-6 58 0 26-4 56 3 22 1 39 11 1 8-35 9H49q-38-1-37-11Z"/>
+  <path d="M27 216q13 3 24 2m112 0q13 2 24 0m16 0 18-3" fill="none" stroke="#779d9d" stroke-width="1.7" stroke-linecap="round" opacity=".59"/>
+  <!-- Two low wings around the taller, octagonal cookie tower. -->
+  <path d="M38 153h184v53H38z" fill="url(#cookie)" stroke="#63433c" stroke-width="3.3"/>
+  <path d="M41 157h178v46H41z" fill="url(#crumb)"/>
+  <path d="m27 158 18-23h169l19 23-4 5H31z" fill="#346261" stroke="#3c504d" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M37 147h47m96 0h45m-195 9h53m98 0h48m-172-19-7 19m149-19 7 19" fill="none" stroke="#7ba58b" stroke-width="1.6" opacity=".9"/>
+  <path d="M43 138q6-8 13-5 9-2 15 0 6-2 14 0v9q-7 5-14-2-10 5-16 0-8 5-12-2Zm135-5q7-3 15 0 9-3 15 0 6-1 10 4l1 4q-7 4-14-1-7 5-13 0-6 5-14 1z" fill="#fff8e3"/>
+  <path d="M79 111h102v87l-14 9H94l-15-9z" fill="url(#cookie)" stroke="#68443c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M83 114h94v81l-12 8H96l-13-8z" fill="url(#crumb)"/>
+  <path d="M86 123v74l10 6v-82m78 2v74l-9 6v-82" fill="#985b45" opacity=".55"/>
+  <path d="M96 125v73m69-73v73" fill="none" stroke="#edae79" stroke-width="1.9" opacity=".72"/>
+  <!-- A brass telescope peers from the carved peppermint dome. -->
+  <path d="M67 110q0-45 34-60 15-7 29-7t28 7q34 15 35 60z" fill="url(#dome)" stroke="#354e4d" stroke-width="3.5"/>
+  <path d="M79 107q2-34 24-51m-9 52q4-40 22-55m46 55q-4-40-19-53m32 51q-3-28-17-44M74 88q10-7 31-8" fill="none" stroke="#afc4a1" stroke-width="2" stroke-linecap="round" opacity=".78"/>
+  <path d="M119 96V57q0-10 11-10t11 10v39z" fill="#273d43" stroke="#4f736b" stroke-width="2.1"/>
+  <path d="m130 77 43-50 12 11-43 50z" fill="url(#brass)" stroke="#60484b" stroke-width="2.7" stroke-linejoin="round"/>
+  <path d="m164 35 9-12 16 13-10 12z" fill="url(#brass)" stroke="#60484b" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="m168 27 10-9 16 13-7 8z" fill="#718d94" stroke="#4b525d" stroke-width="2.7" stroke-linejoin="round"/>
+  <path d="m177 22 11 9m-57 49 30-35" fill="none" stroke="#fff2ce" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="137" cy="82" r="6" fill="#ba8064" stroke="#63494a" stroke-width="2"/>
+  <path d="M73 84q5-16 16-25 6-6 19-11l14-5 1 7q-6 7-14 6-5 9-12 7-4 9-10 8-4 11-14 13Zm70-39q17 3 30 17 4 6 1 9-7-1-10-8-8 1-12-7-7 0-10-6z" fill="#fffbe5" stroke="#e4e4ca" stroke-width="1"/>
+  <path d="M64 107q8-6 17-3 8-5 16 0 7-4 15 0 7-5 18 0 9-4 18 0 8-5 17 0 10-5 18 0 9-3 13 4l-2 7q-7 4-15 0-8 5-16 0-9 6-17 1-8 4-16 0-8 5-16 0-9 5-17 0-8 5-16-1-12 5-17-2z" fill="#f9f7e2" stroke="#dbe2d0" stroke-width="1.2"/>
+  <!-- The circular stained-sugar star window and two tiny side lights. -->
+  <circle cx="129.5" cy="145" r="24" fill="#764c4b" stroke="#593f44" stroke-width="2"/>
+  <circle cx="129.5" cy="145" r="20.5" fill="#fee2b3"/>
+  <circle cx="129.5" cy="145" r="17" fill="#2e2d38"/>
+  <path d="M129.5 131.5l3.7 9.4 10 .6-7.8 6.6 2.6 9.6-8.5-5.4-8.5 5.4 2.6-9.6-7.8-6.6 10-.6z" fill="#796172" stroke="#9b7581" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M44 183v-7a13 13 0 1 1 26 0v7zm145 0v-7a13 13 0 1 1 26 0v7z" fill="#fee4b5" stroke="#795048" stroke-width="1.8"/>
+  <path d="M48 179v-3a9 9 0 0 1 18 0v3zm145 0v-3a9 9 0 0 1 18 0v3z" fill="#2e2d38"/>
+  <path d="M57 168v11m-9-5h18m136-6v11m-9-5h18" fill="none" stroke="#7e5b63" stroke-width="1.4"/>
+  <path d="M43 181q6-3 12 0 6-3 11 0 4-2 6 2l-2 2H46q-5 0-3-4zm145 0q6-3 12 0 6-3 11 0 4-2 6 2l-2 2h-24q-5 0-3-4z" fill="#fff8e2"/>
+  <path d="M110 206v-18a20 20 0 0 1 40 0v18z" fill="#ffeac3" stroke="#714b44" stroke-width="2.5"/>
+  <path d="M114 206v-18a16 16 0 0 1 32 0v18z" fill="#386567" stroke="#5d8580" stroke-width="1.3"/>
+  <path d="M119 191v-3a11 11 0 0 1 22 0v3z" fill="#2e2d38"/>
+  <path d="M130 177v13m-10-6h20" fill="none" stroke="#7e5b63" stroke-width="1.35"/>
+  <path d="M120 196h15v6h-15z" fill="#4c7774" stroke="#88a697" stroke-width="1"/>
+  <circle cx="141" cy="198" r="1.9" fill="#efce88"/>
+  <path d="M106 205h48v6h-48z" fill="#754c43"/>
+  <path d="M104 211q8-4 16-1h25q7-1 11 2l-1 2h-51z" fill="#fff4d8"/>
+  <!-- Star-shaped biscuit pops at the sides of the observatory. -->
+  <path d="M27 212v-25m208 24v-32" stroke="#52564a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="m27 174 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1zm208-10 4 7 8 1-6 6 2 8-8-4-7 4 1-8-6-6 8-1z" fill="#efbd76" stroke="#a1705c" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="m25 183 2-4 2 4m204-8 2-5 2 5" fill="none" stroke="#fff4c8" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M22 214q8-4 16-1m43-1q9-4 16-1m93-1q9-4 17-1m17 6q6-5 14-3" fill="none" stroke="#fff8e3" stroke-width="3.9" stroke-linecap="round"/>
+</svg>

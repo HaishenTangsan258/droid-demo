@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230">
+  <defs>
+    <linearGradient id="cookie" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f3bb79"/><stop offset=".6" stop-color="#c67a4b"/><stop offset="1" stop-color="#9c593e"/>
+    </linearGradient>
+    <linearGradient id="roof" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#92698e"/><stop offset="1" stop-color="#523c66"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fffbed"/><stop offset=".62" stop-color="#eef4ed"/><stop offset="1" stop-color="#abbfc0"/>
+    </linearGradient>
+    <pattern id="crumb" width="21" height="17" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="4" r=".9" fill="#7f4a3e" opacity=".5"/>
+      <circle cx="14" cy="11" r="1.1" fill="#ffcf94" opacity=".6"/>
+    </pattern>
+    <g id="gumdrop">
+      <path d="M-7 4a7 7 0 1 1 14 0q-1 3-7 3t-7-3Z" stroke="#573b50" stroke-width="1.2"/>
+      <path d="M-3-.5q1-4 4-3.8" fill="none" stroke="#fff3c9" stroke-width="1.2" stroke-linecap="round" opacity=".83"/>
+      <circle cx="3.2" cy="0" r=".75" fill="#fff3c9" opacity=".83"/>
+    </g>
+  </defs>
+  <ellipse cx="130" cy="219" rx="117" ry="8" fill="#071c22" opacity=".3"/>
+  <path fill="url(#snow)" d="M13 214q12-9 34-9 30-8 53-3 25-7 60 0 33-4 57 5 19 0 31 7 2 9-35 10H50q-40 1-37-10Z"/>
+  <path fill="none" stroke="#799da3" stroke-width="1.6" opacity=".57" stroke-linecap="round" d="M27 218q10 1 22 0m116-1q11 2 23 1m28-1 14-2"/>
+  <!-- A low, wide shop with a raised gumdrop pediment and purple sugar tiles. -->
+  <path fill="url(#cookie)" stroke="#684235" stroke-width="3.5" stroke-linejoin="round" d="M32 119h190v88H32z"/>
+  <path fill="url(#crumb)" d="M36 123h182v80H36z"/>
+  <path fill="url(#roof)" stroke="#47364f" stroke-width="3.7" stroke-linejoin="round" d="M19 121l22-43 30-11 27-26h62l29 26 26 11 22 43-2 7H22Z"/>
+  <path d="M44 85h170m-177 14h184m-193 13h199M72 70l-5 15m120-15 6 15M57 85l-6 14m23-14-4 14m114-14 4 14m14-14 6 14M44 99l-6 13m32-13-4 13m30-13-2 13m75-13 2 13m23-13 4 13m15-13 7 13" fill="none" stroke="#bc8da7" stroke-width="1.6" opacity=".75" stroke-linecap="round"/>
+  <path fill="#f8f9eb" stroke="#e0e1cf" stroke-width="1.2" d="M38 79q3-5 13-8l19-8 26-25q6-2 12 1 9-3 20 0 10-3 20 0 8-3 14 0l29 25 27 11q6 3 4 7-6 3-14-3-10 2-17-6-8 4-14-5-11 0-16-13-9 2-15-6-10 5-17-2-9 6-20 2-5 8-14 6-7 13-16 12-5 8-14 6-8 9-16 6-9 7-13 1z"/>
+  <path d="M88 112V81l40-27 40 27v31Z" fill="url(#cookie)" stroke="#714841" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m82 82 46-31 46 31" fill="none" stroke="#533c5c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m82 80 46-30 46 30" fill="none" stroke="#fff5db" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#gumdrop" x="110" y="92" fill="#a677ad"/><use href="#gumdrop" x="128" y="87" fill="#ec9c4b"/><use href="#gumdrop" x="146" y="92" fill="#73a78a"/>
+  <path d="M22 118q9-3 17 0 10-4 19 0 9-4 18 0 9-5 18 0 8-5 17 0 9-4 17 0 9-4 17 0 9-5 18 0 9-4 18 0 9-4 18 0 9-4 18 0 9-4 18 0l2 6q-5 5-15 1-9 5-19 1-10 5-19 0-10 5-19 0-9 4-18 0-9 4-18 0-9 4-18 0-8 5-18 0-9 5-19 0-9 5-19 0-9 4-17-1-10 3-15-1z" fill="#fff6dc"/>
+  <!-- Sugar-striped awning and the wide display of carved wooden toys. -->
+  <path d="M98 143l8-15h107l9 15z" fill="#527e76" stroke="#405a55" stroke-width="2" stroke-linejoin="round"/>
+  <path d="m113 128-4 15h13l3-15zm26 0-1 15h13v-15zm26 0 1 15h13l-2-15zm25 0 3 15h13l-4-15z" fill="#e7dcb7"/>
+  <path d="M98 142h124v4q-5 7-12 1-6 6-13 0-6 6-13 0-6 6-13 0-6 6-13 0-6 6-13 0-6 6-13 0-6 6-13 0-6 6-13 0-5 3-8-2z" fill="#78a291" stroke="#49695e" stroke-width="1.2"/>
+  <rect x="107" y="153" width="108" height="41" rx="5" fill="#f9e4bb" stroke="#744b42" stroke-width="2.5"/>
+  <rect x="111" y="157" width="100" height="33" rx="2.2" fill="#302b3a"/>
+  <path d="M112 183h98" fill="none" stroke="#644950" stroke-width="1.2"/>
+  <path d="M116 181h23v-10h-8v-6h-8v6h-7zM120 181a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm15 0a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm19-3h13v7h-13zm21 0h13v7h-13zm-23 0h17v-5h-17zm21 0h17v-5h-17zM159.5 174q-10-6-6-8 4-3 6 8 2-11 6-8 4 2-6 8zm21 0q-10-6-6-8 4-3 6 8 2-11 6-8 4 2-6 8z" fill="#75535b"/>
+  <path d="M145 157v33m49-33v33" stroke="#896064" stroke-width="2"/>
+  <path d="M104 190h113v6H104z" fill="#9a614a" stroke="#704841" stroke-width="1.7"/>
+  <path d="M104 191q8-4 16-1 9-3 18 0 8-3 18 0 11-4 20 0 11-3 20 0 11-3 20 0l2 3q-3 5-10 3h-98q-9 0-6-5z" fill="#fff3d8"/>
+  <path d="M47 206v-39a20 20 0 1 1 40 0v39z" fill="#fce6bd" stroke="#794b3f" stroke-width="2.5"/>
+  <path d="M51 206v-39a16 16 0 0 1 32 0v39z" fill="#60466e" stroke="#977492" stroke-width="1.5"/>
+  <path d="M56 171v-4a11 11 0 0 1 22 0v4z" fill="#302b3a"/>
+  <path d="M67 156v14m-10-6h20" fill="none" stroke="#856067" stroke-width="1.6"/>
+  <path d="M57 187h15v12H57z" fill="#745783" stroke="#9a7a98" stroke-width="1"/>
+  <circle cx="77" cy="182" r="2.3" fill="#f6d080"/>
+  <path d="M43 207h48v4H43z" fill="#755343"/>
+  <path d="M37 140q6-5 12 0 7-5 13 0 5-5 11 0 5-6 11 0" fill="none" stroke="#fff3d5" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="M136 203q5-5 10 0 5-5 10 0 5-5 10 0 5-5 10 0 5-5 10 0 5-5 10 0" fill="none" stroke="#fff3d5" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Sugared gumdrops beside the snow-covered steps. -->
+  <use href="#gumdrop" x="26" y="204" fill="#d78591" transform="rotate(-12 26 204)"/>
+  <use href="#gumdrop" x="102" y="208" fill="#83a98d"/>
+  <use href="#gumdrop" x="219" y="205" fill="#eb9d54"/>
+  <use href="#gumdrop" x="236" y="208" fill="#aa77b1" transform="rotate(14 236 208)"/>
+  <path d="M36 212q8-4 21 0m47 4q8-4 19-2m88-1q6-4 16-1" fill="none" stroke="#fff9e6" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
