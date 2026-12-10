@@ -35,4 +35,10 @@ Read reports/naughty-or-nice.md and return the complete report in your final mes
 
 ## Proof of execution
 
-The checked-in sample is at `reports/naughty-or-nice.md`. The Factory Automation ID and run link are recorded below after the live run.
+- **Live automation:** [Guildmas Naughty-or-Nice Sweep](https://app.factory.ai/automations/887dd28e-184e-41ac-a98f-18f29baf8046)
+- **Automation ID:** `887dd28e-184e-41ac-a98f-18f29baf8046`
+- **First run:** [run session](https://app.factory.ai/sessions/1431b460-f0c2-4185-8538-bd7522c00250), observed as **success** at 2026-12-10 04:25 UTC.
+- **Fresh-clone verification:** all 5 tests passed; the scanner generated a report with 3 open markers across 3 source files.
+- **Checked-in sample:** [reports/naughty-or-nice.md](reports/naughty-or-nice.md).
+
+The live automation and its run sessions are private to the repository owner. The GitHub repository and checked-in sample are the public submission artifacts.
