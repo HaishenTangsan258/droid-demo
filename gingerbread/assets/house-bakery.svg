@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230">
+  <defs>
+    <linearGradient id="cookie" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f4c085"/><stop offset=".53" stop-color="#c97846"/><stop offset="1" stop-color="#955233"/>
+    </linearGradient>
+    <linearGradient id="roof" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#96515c"/><stop offset="1" stop-color="#542a39"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fffbeb"/><stop offset=".65" stop-color="#f4f6f1"/><stop offset="1" stop-color="#a7c2c2"/>
+    </linearGradient>
+    <pattern id="crumb" width="18" height="19" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path fill="#82472e" opacity=".38" d="M2 4h1.5v1.5H2zm8 9h2v1.5h-2z"/><circle cx="12" cy="3" r="1" fill="#ffdb9b" opacity=".55"/>
+    </pattern>
+    <g id="mint">
+      <circle r="12" fill="#6f353e" stroke="#402a34" stroke-width="1.5"/>
+      <circle r="10.5" fill="#fff3d9"/>
+      <path fill="#c85158" d="M0 0Q-4-6-1-10.5L4-10Q1-7 0 0ZM0 0Q6-4 10.5-1L10 4Q7 1 0 0ZM0 0Q4 6 1 10.5L-4 10Q-1 7 0 0ZM0 0Q-6 4-10.5 1L-10-4Q-7-1 0 0Z"/>
+      <circle cx="-4" cy="-5" r="1.1" fill="#fff8df"/>
+    </g>
+  </defs>
+  <ellipse cx="132" cy="218" rx="119" ry="8" fill="#071c22" opacity=".3"/>
+  <path fill="url(#snow)" d="M11 213q10-8 27-7 16-9 37-4 38-7 58 0 36-7 56-1 29-2 44 8 16-1 18 5 3 9-39 10H51q-44-1-40-11Z"/>
+  <path fill="none" stroke="#789d9d" stroke-width="2" stroke-linecap="round" opacity=".55" d="M25 216q12 3 24 2m145 1 20-1m9-3 11-1"/>
+  <!-- A low kitchen wing, brick oven chimney and steep, iced gable. -->
+  <path fill="url(#cookie)" stroke="#593629" stroke-width="3" stroke-linejoin="round" d="M151 118h73v89h-73z"/>
+  <path fill="url(#crumb)" d="M154 124h67v80h-67z"/>
+  <path fill="#743e43" stroke="#512f37" stroke-width="3" stroke-linejoin="round" d="m145 127 13-25h60l16 25z"/>
+  <path d="M151 113h73m-77 8h82m-64-19-7 25m27-25v25m20-25 8 25" fill="none" stroke="#a65f65" stroke-width="1.6" opacity=".7"/>
+  <path d="M154 106q3-8 10-6l51-1q5 0 9 7l3 5q-5 3-10-2-7 4-13-1-8 4-13 0-8 5-16 0-8 5-17 2z" fill="#fff7e1"/>
+  <path fill="#985842" stroke="#613b35" stroke-width="3" d="M164 39h23v69h-23z"/>
+  <path fill="none" stroke="#cf8b64" stroke-width="2" d="M164 53h23m-23 10h23m-23 10h23m-13-20v10m6 0v10"/>
+  <path fill="#fdf5df" stroke="#d7dfcf" stroke-width="1.2" d="M159 43q-1-8 5-8 6-5 13 0 5-2 9 1 6-1 7 5l-1 4q-4 4-10 0-6 4-13 0-7 3-10-2Z"/>
+  <path fill="url(#cookie)" stroke="#593629" stroke-width="3.5" stroke-linejoin="round" d="M34 112 99 53l66 60v94H34z"/>
+  <path fill="url(#crumb)" d="M38 116 99 60l62 56v87H38z"/>
+  <path fill="none" stroke="#ffc888" stroke-width="2" opacity=".65" d="M42 122v75m116-74v74m48-58h13"/>
+  <path fill="url(#roof)" stroke="#4c2a33" stroke-width="4" stroke-linejoin="round" d="M21 113 93 38q6-6 12 0l73 75-9 12-70-68-69 68z"/>
+  <path fill="none" stroke="#bf7a79" stroke-width="1.7" opacity=".83" stroke-linecap="round" d="M44 95q8 3 11 9m6-27q8 3 11 10m5-26q9 3 11 9m25-8q-7 2-9 8m26 8q-7 2-10 8m28 8q-8 2-10 8m25 10q-7 1-9 5"/>
+  <path d="m23 111 70-75q6-7 13 0l73 75q1 6-4 7-6 1-8-7-9-1-13-12-8 0-13-12-10-1-13-11-9 0-14-11-9-2-14-15-5 10-15 14-4 10-14 13-3 9-12 12-4 10-14 12-3 11-12 12-3 7-9 5-4-2-1-7Z" fill="#f9fbec" stroke="#dadfce" stroke-width="1.2" stroke-linejoin="round"/>
+  <path fill="none" stroke="#fff8db" stroke-linecap="round" stroke-width="3" d="M41 131q5 6 10 0 5 6 10 0 5 6 10 0m55 0q5 6 10 0 5 6 10 0 5 6 10 0"/>
+  <use href="#mint" x="99" y="85"/>
+  <!-- Store sign, apple-green shutters and cocoa inset door. -->
+  <rect x="67" y="109" width="65" height="20" rx="7" fill="#462d35" stroke="#7a403e" stroke-width="3"/>
+  <rect x="69.5" y="111.5" width="60" height="15" rx="5" fill="none" stroke="#d69366" stroke-width=".8"/>
+  <text x="99.5" y="122.1" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="9.2" letter-spacing="1.4" fill="#fff1cf">BAKERY</text>
+  <path fill="#557f6b" stroke="#36524a" stroke-width="2" stroke-linejoin="round" d="M40 151h10v29H40zm39 0h10v29H79z"/>
+  <path fill="none" stroke="#96b999" stroke-width="1.2" d="M43 157h5m-5 6h5m-5 6h5m-5 6h5m34-18h5m-5 6h5m-5 6h5m-5 6h5"/>
+  <rect x="48" y="145" width="33" height="41" rx="4.5" fill="#fff2d5" stroke="#68443b" stroke-width="2"/>
+  <rect x="51.5" y="148.5" width="26" height="34" rx="2.5" fill="#302b35"/>
+  <path d="M64.5 150v31m-11-17h22" fill="none" stroke="#765253" stroke-width="2"/>
+  <path d="M47 180q7-4 14 0 6-3 13 0 8-3 9 4-1 5-9 2H53q-8 1-6-6Z" fill="#ffffeb"/>
+  <path d="M103 205v-39a20 20 0 0 1 40 0v39Z" fill="#fff0ce" stroke="#75483f" stroke-width="2.4"/>
+  <path d="M107 205v-39a16 16 0 0 1 32 0v39Z" fill="#315251" stroke="#416665" stroke-width="1.3"/>
+  <path d="M112 170v-5a11 11 0 0 1 22 0v5Z" fill="#302b35"/>
+  <path d="M123 154v15m-10-7h20" fill="none" stroke="#765253" stroke-width="1.5"/>
+  <path d="M114 190h17v10h-17z" fill="#48706b" stroke="#8ba691" stroke-width="1"/>
+  <circle cx="133.5" cy="181" r="2.4" fill="#f7ca76"/>
+  <path fill="#f0d5ae" stroke="#6d4738" stroke-width="2" d="M177 147h30v35h-30z"/>
+  <path fill="#302b35" d="M180 150h24v29h-24z"/>
+  <path fill="none" stroke="#765253" stroke-width="2" d="M192 150v28m-12-15h24"/>
+  <path fill="#fff7e2" d="M174 178q5-3 11 0 6-4 13 0 8-2 11 1 2 4-3 6h-27q-7 0-5-7z"/>
+  <path fill="#80503b" d="M99 203h48v5H99z"/><path fill="#ffedce" d="M98 206q6-4 16-1h27q6-1 8 3l-1 3H97z"/>
+  <!-- Candy by the oven and red sugar jewels tucked into the snow. -->
+  <path d="M229 209v-23" stroke="#5f594b" stroke-width="2"/>
+  <use href="#mint" x="229" y="185" transform="rotate(18 229 185)"/>
+  <path d="M20 208v-17q0-8 6-8 5 0 6 5" fill="none" stroke="#693641" stroke-width="8" stroke-linecap="round"/>
+  <path d="M20 208v-17q0-8 6-8 5 0 6 5" fill="none" stroke="#fff3d6" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="m18 205 4-3m-4-6 4-3m-1-8 3 3m5-3-1 3" fill="none" stroke="#c64c58" stroke-width="2" stroke-linecap="round"/>
+  <path d="M37 209q5-7 10 0m111 1q5-6 12 0m51 2q7-4 13 0" fill="none" stroke="#fff9e9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 213q13 2 21 0m73 3h12m19-6 9 1" fill="none" stroke="#789d9d" stroke-width="1.4" stroke-linecap="round" opacity=".58"/>
+</svg>
